@@ -3,6 +3,7 @@
 ```sh
 npm create astro@latest -- --template minimal
 ```
+test
 
 > 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
 
