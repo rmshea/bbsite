@@ -35,7 +35,7 @@ const burritos = [
     options: "Beef +2 \u00b7 Chicken",
   },
   {
-    name: ["BEAN AND CHEESE", "BURRITO"],
+    name: ["BEAN AND", "CHEESE"],
     price: "7",
     schemaPrice: "7.00",
     copy: "Pinto and white bean, 3-cheese blend",
@@ -310,7 +310,7 @@ const structuredData = {
       @font-face{font-family:"TEX Slab";src:local("TEX:SLAB"),local("TEX Slab"),url("/fonts/tex-slab.woff2") format("woff2"),url("/fonts/tex-slab.otf") format("opentype");font-weight:100 900;font-display:swap}
       @font-face{font-family:"BB V3";src:local("BB V3"),url("/fonts/bb-v3.woff2") format("woff2"),url("/fonts/bb-v3.otf") format("opentype");font-weight:400;font-display:swap}
       @font-face{font-family:"Arial Rounded MT Bold";src:local("Arial Rounded MT Bold"),local("ArialRoundedMTBold"),url("/fonts/arial-rounded-mt-bold.woff2") format("woff2"),url("/fonts/arial-rounded-mt-bold.ttf") format("truetype");font-weight:400 700;font-display:swap}
-      :root{--red:#ed1c24;--ink:#b81219;--note:#d6151d;--paper:#fff;--white:#fff;--m:48px;--max:1360px;--font-copy:"Arial Rounded MT Bold","Nunito","Arial",sans-serif;--font-display:"TEX Slab","BB V3","Alfa Slab One","Rockwell","Georgia",serif;--font-head:"Arial Rounded MT Bold","Nunito","Arial",sans-serif;--font-body:"Arial Rounded MT Bold","Nunito",sans-serif;--font-label:"TEX Sans","Archivo","Arial",sans-serif;--footer-h:0px}
+      :root{--red:#ed1c24;--ink:#ed1c24;--note:#ed1c24;--paper:#fff;--white:#fff;--m:48px;--max:1360px;--font-copy:"Arial Rounded MT Bold","Nunito","Arial",sans-serif;--font-display:"TEX Slab","BB V3","Alfa Slab One","Rockwell","Georgia",serif;--font-head:"Arial Rounded MT Bold","Nunito","Arial",sans-serif;--font-body:"Arial Rounded MT Bold","Nunito",sans-serif;--font-label:"TEX Sans","Archivo","Arial",sans-serif;--footer-h:0px}
       *{box-sizing:border-box;margin:0;padding:0}
       html{overflow-x:clip;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
       body{background:var(--red);color:var(--ink);font:700 18px/1.4 var(--font-body);overflow-x:clip}
@@ -332,10 +332,10 @@ const structuredData = {
       /* section titles: one shared size (set by fitTitles() so the longest word fills its column), all left-aligned */
       .big{font-family:var(--font-label);font-weight:900;font-size:var(--title,clamp(56px,12.4vw,178px));line-height:.86;letter-spacing:-.02em;text-transform:uppercase;text-align:left}
       .label{font:800 13px/1 var(--font-label);letter-spacing:.06em;text-transform:uppercase}
-      .btn{display:inline-flex;align-items:center;gap:10px;font:700 14px/1 var(--font-head);letter-spacing:.04em;text-transform:uppercase;text-decoration:none;padding:15px 20px;border-radius:7.25px;background:var(--note);color:#fff;border:2px solid var(--note);transition:transform .2s,background .2s,color .2s}
-      .btn:hover{transform:translateY(-2px);background:var(--ink);border-color:var(--ink)}
-      .btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}.btn.ghost:hover{background:var(--ink);color:#fff}
-      .btn.inv{background:#fff;color:var(--ink);border-color:#fff}.btn.inv:hover{background:#fde8e9;border-color:#fde8e9;color:var(--ink)}
+      .btn{display:inline-flex;align-items:center;gap:10px;font:700 14px/1 var(--font-head);letter-spacing:.04em;text-transform:uppercase;text-decoration:none;padding:15px 20px;border-radius:7.25px;background:var(--red);color:#fff;border:2px solid var(--red);transition:transform .2s,background .2s,color .2s}
+      .btn:hover{transform:translateY(-2px)}
+      .btn.ghost{background:transparent;color:var(--red);border-color:var(--red)}.btn.ghost:hover{background:var(--red);color:#fff}
+      .btn.inv{background:#fff;color:var(--red);border-color:#fff}.btn.inv:hover{background:#fde8e9;border-color:#fde8e9;color:var(--red)}
       .btn svg{width:14px;height:12px;fill:currentColor;transition:transform .2s}.btn:hover svg{transform:translateX(3px)}
       .rule2,.dbl{border:0;position:relative;height:9px}
       .rule2::before,.rule2::after,.dbl::before,.dbl::after{content:"";position:absolute;left:0;right:0;height:3px;background:var(--red);border-radius:999px}
@@ -725,11 +725,13 @@ const structuredData = {
               {/* Storefront photo hidden for now
               <div class="store"><img src="/v2/storefront.jpg" alt="The Burrito Bear storefront at 380 Broome St in Nolita, New York City with red doors under a white sign" width="1248" height="560" loading="lazy" /></div>
               */}
+              {/* Burrito photos hidden for now
               <div class="bento" role="group" aria-label="Burrito photos">
                 {BURRITO_PHOTOS.map((ph) => (
                   <figure class="ph"><img src={ph.src} alt={ph.alt} width={ph.w} height={ph.h} loading="lazy" decoding="async" style={`object-position:${ph.pos}`} /></figure>
                 ))}
               </div>
+              */}
             </div>
           </section>
         </main>
