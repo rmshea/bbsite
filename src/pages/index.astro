@@ -551,7 +551,7 @@ const structuredData = {
       .fcols .col{font:400 clamp(13px,1.1vw,16px)/1.125 var(--font-head);letter-spacing:.06em}.fcols .addr{display:block;font:400 clamp(17px,1.67vw,24px)/1.083 var(--font-copy);letter-spacing:0}.fcols .hrs{display:block;margin-top:2px}
       .fcols a{text-decoration:none;border-bottom:2px solid transparent}.fcols a:hover{border-color:#fff}
       .fcols .col h4{display:none}
-      .micro{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:clamp(28px,6vw,88px);font:400 clamp(11px,1.1vw,16px)/1.125 var(--font-head);letter-spacing:.06em;text-transform:uppercase}
+      .micro{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px 20px;margin-top:clamp(28px,6vw,88px);font:400 clamp(11px,1.1vw,16px)/1.125 var(--font-head);letter-spacing:.06em;text-transform:uppercase}
       .js .rise{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.js .rise.in{opacity:1;transform:none}
       @media (max-width:960px){
         .feat{grid-template-columns:1fr}.feat .vr{display:none}.feat article+article{margin-top:28px;padding-top:28px;position:relative}.feat article+article::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--red);border-radius:999px}
@@ -574,7 +574,7 @@ const structuredData = {
         .cols h3{font-size:clamp(20px,5.4vw,26px)}.cols p.small{font-size:14px}
         .ten b{font-size:clamp(56px,16vw,76px)}.ten span{font-size:14px}
         ol.steps{gap:12px}ol.steps li{grid-template-columns:30px 1fr;gap:8px;font-size:14px}ol.steps b{font-size:22px}
-        .fcols,.micro{grid-template-columns:1fr 1fr}.micro span:last-child{grid-column:1/-1}.fcols>.logo-c{grid-column:1/-1}
+        .fcols{grid-template-columns:1fr 1fr}.fcols>.logo-c{grid-column:1/-1}
         
         
       }
@@ -843,7 +843,7 @@ const structuredData = {
         <div class="col"><h4>Say hi</h4><a href={MAIL_URL}>hello@burritobear.com</a><br /><a href={ORDER_URL}>Order Pickup Online</a><br /><a href={CATERING_URL}>Catering Inquiries</a></div>
         <div class="col"><h4>Follow</h4><a href={INSTA_URL} target="_blank" rel="noopener noreferrer">Instagram</a><br /><a href={TIKTOK_URL} target="_blank" rel="noopener noreferrer">TikTok</a><br /><a href={MAPS_URL} target="_blank" rel="noopener noreferrer">Google Maps</a></div>
       </div>
-      <div class="micro"><span>&copy; 2026 Burrito Bear</span><span>Bears love burritos</span><span>Choose a topic, get a burrito poem</span></div>
+      <div class="micro"><span>&copy; 2026 Burrito Bear</span><span>Bears love burritos</span></div>
     </footer>
 
     <script is:inline>
